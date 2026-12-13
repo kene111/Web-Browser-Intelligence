@@ -319,3 +319,6 @@ The extension works within the capabilities and restrictions of Chrome Extension
 Browser Intelligence is designed around local-first processing.
 
 The goal is to give users visibility into their browsing behavior without requiring them to send personal browsing information to an external analytics service.
+
+## LINK TO DEMO VIDEO
+- [Version 1.](https://drive.google.com/file/d/1S9pRShYXmWgrvGQjOu_oSgnJiSWdTe-I/view?usp=sharing)
