@@ -1,6 +1,6 @@
 {
   "name": "browser-analytics-intelligence",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "private": true,
   "description": "Understand your browsing habits, organize your tabs, and gain actionable insights into your browser activity.",
   "type": "module",

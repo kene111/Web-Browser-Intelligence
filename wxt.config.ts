@@ -19,15 +19,14 @@ export default defineConfig({
     },
     description:
       'Understand your browsing habits, organize your tabs, and gain actionable insights.',
-    version: '1.0.1',
-    version_name: '1.0.1 Initial Release',
+    version: '1.0.2',
+    version_name: '1.0.2 Clean Release',
     permissions: [
       "tabs",
       "history",
       "topSites",
       "system.memory",
       "storage",
-      "alarms",
       "idle",
       "management"
     ],
