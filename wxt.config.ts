@@ -12,10 +12,10 @@ export default defineConfig({
     modules: ['@wxt-dev/module-react'],
     name: "Browser Analytics & Intelligence",
     icons: {
-      16: '/product_icons/16.png',
-      32: '/product_icons/32.png',
-      48: '/product_icons/48.png',
-      128: '/product_icons/128.png',
+      16: '/product_icons/16/16.png',
+      32: '/product_icons/32/32.png',
+      48: '/product_icons/48/48.png',
+      128: '/product_icons/128/128.png',
     },
     description:
       'Understand your browsing habits, organize your tabs, and gain actionable insights.',
