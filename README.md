@@ -1,4 +1,4 @@
-# Browser Intelligence
+# Browser Analytics & Intelligence
 
 A privacy-first browser analytics and decluttering Chrome extension built with WXT, React, and TypeScript.
 
@@ -322,3 +322,4 @@ The goal is to give users visibility into their browsing behavior without requir
 
 ## LINK TO DEMO VIDEO
 - [Version 1.](https://drive.google.com/file/d/1S9pRShYXmWgrvGQjOu_oSgnJiSWdTe-I/view?usp=sharing)
+- [Version 2.](https://drive.google.com/file/d/1ejZcCxMQaAVn6i7I2x7EqqEWiyA0DVqa/view?usp=drive_link)
