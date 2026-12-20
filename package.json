@@ -1,8 +1,8 @@
 {
-  "name": "wxt-react-starter",
-  "version": "0.0.0",
+  "name": "browser-analytics-intelligence",
+  "version": "1.0.0",
   "private": true,
-  "description": "manifest.json description",
+  "description": "Understand your browsing habits, organize your tabs, and gain actionable insights into your browser activity.",
   "type": "module",
   "scripts": {
     "dev": "wxt",

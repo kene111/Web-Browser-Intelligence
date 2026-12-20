@@ -10,8 +10,17 @@ import tailwindcss from "@tailwindcss/vite";
 export default defineConfig({
   manifest: {
     modules: ['@wxt-dev/module-react'],
-    name: "Browser Intelligence",
-    description: "Privacy-first browser analytics and decluttering",
+    name: "Browser Analytics & Intelligence",
+    icons: {
+      16: '/product_icons/16.png',
+      32: '/product_icons/32.png',
+      48: '/product_icons/48.png',
+      128: '/product_icons/128.png',
+    },
+    description:
+      'Understand your browsing habits, organize your tabs, and gain actionable insights.',
+    version: '1.0.0',
+    version_name: '1.0.0 Initial Release',
     permissions: [
       "tabs",
       "history",
