@@ -323,3 +323,6 @@ The goal is to give users visibility into their browsing behavior without requir
 ## LINK TO DEMO VIDEO
 - [Version 1.](https://drive.google.com/file/d/1S9pRShYXmWgrvGQjOu_oSgnJiSWdTe-I/view?usp=sharing)
 - [Version 2.](https://drive.google.com/file/d/1ejZcCxMQaAVn6i7I2x7EqqEWiyA0DVqa/view?usp=drive_link)
+
+## LINK TO EXTENSION
+- [Public Link](https://chromewebstore.google.com/detail/browser-analytics-intelli/dkhgpccgfjbclijdcpbgadhdboiiikmg)
